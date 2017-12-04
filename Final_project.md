@@ -38,10 +38,10 @@ https://stdntpartners-my.sharepoint.com/personal/chanoknan_sa-ngiamjai_studentpa
 PlayStore Link
 https://play.google.com/store/apps/details?id=app.beedle.pocketreview
 ---------------------------------------------------------------
-ให้ทำ VDO สำหรับการนำเสนอ feature ต่าง ๆ ของ app อีกทั้งยังต้องมีการ review.
-สิ่งที่สำคัญมาก ๆ คือ ต้องนำ app ไปให้คนอื่น ๆ ที่ไม่อยู่ในชั้นเรียนเป็นคน review.
----------------------------------------------------------------
-ให้เพิ่มในส่วนท้ายของ VDO ให้ทำการทดสอบ app ด้วยโปรแกรมชื่อว่า Monkey.
+Application Presentation
+https://youtu.be/P2U4AxgQl7Y
+Monkey Testing
 https://youtu.be/i9ZZHXlG59I
+---------------------------------------------------------------
 adb shell monkey -p your.package.name -s 01418546 10000.
 ---------------------------------------------------------------
