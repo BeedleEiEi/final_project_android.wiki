@@ -28,12 +28,8 @@ Example response :
 {"AUD":1.4884,"BGN":1.9558,"BRL":4.1296,"CAD":1.4894,"CHF":1.0946,"CNY":7.3903,"CZK":27.03,"DKK":7.4503,"GBP":0.7989,"HKD":8.8652,"HRK":7.5105,"HUF":313.3,"IDR":15007.54,"ILS":4.3182,"INR":75.8528,"JPY":128.07,"KRW":1315.78,"MXN":19.8996,"MYR":4.4382,"NOK":9.4401,"NZD":1.6518,"PHP":52.615,"PLN":4.244,"RON":4.4693,"RUB":77.543,"SEK":9.2413,"SGD":1.5389,"THB":40.115,"TRY":3.2285,"USD":1.1432,"ZAR":16.8758}
      */
 ---------------------------------------------------------------
-ใส่ Link ของ VDO สำหรับการนำเสนอผลงาน.
----------------------------------------------------------------
 ใส่ Link ของไฟล์ APK.:
 https://stdntpartners-my.sharepoint.com/personal/chanoknan_sa-ngiamjai_studentpartner_com/_layouts/15/guestaccess.aspx?docid=06863e1e3e606482aa407276337839350&authkey=Af1luJ2T4mlzmfFtDfXUS-k&e=f522c826b0a240daa3b9e8813d4136b4
----------------------------------------------------------------
-ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?.
 ---------------------------------------------------------------
 PlayStore Link
 https://play.google.com/store/apps/details?id=app.beedle.pocketreview
